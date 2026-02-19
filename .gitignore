@@ -1,0 +1,44 @@
+# XAMPP / PHP
+*.log
+error_log
+php_errors.log
+
+# Database
+*.sql
+*.sqlite
+*.db
+
+# Configuration files with sensitive data (uncomment if needed)
+# admin/config.php
+
+# Upload directories (keep structure but ignore content)
+admin/uploadimage/*
+!admin/uploadimage/.gitkeep
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Node modules (if any)
+node_modules/
+
+# Vendor (if using Composer)
+vendor/
+
+# Backup files
+*.bak
+*.backup
+*_backup
